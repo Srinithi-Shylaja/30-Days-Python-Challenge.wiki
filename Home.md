@@ -1,4 +1,4 @@
-# ## ### **![alt](url)**# 📘 30 Days Python Challenge - Wiki
+# 📘 30 Days Python Challenge - Wiki
 
 Welcome to the documentation of my **30 Days Python Challenge** 🚀
 
